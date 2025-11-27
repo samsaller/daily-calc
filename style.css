@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    margin-top: 20px;
+    background: white;
+    padding: 25px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Title + labels */
+h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+label, #today {
+    font-weight: bold;
+    margin-top: 12px;
+    display: block;
+}
+
+#today {
+    text-align: center;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Checkbox should not stretch */
+#fromTomorrow {
+    width: unset;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0066d4;
+}
+
+/* Result area */
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f7f7f7;
+    border-radius: 8px;
+    font-size: 18px;
+    text-align: center;
+    user-select: text;
+}
+
+/* -------------------------- */
+/* 📱 Responsive improvements */
+/* -------------------------- */
+
+@media (max-width: 500px) {
+    input, button {
+        padding: 10px;
+        font-size: 16px;
+    }
+    h2{
+        font-size: 14px;
+    }
+    label, #today, input{
+        font-size: 10px;
+    }
+    .result {
+        font-size: 14px;
+    }
+}

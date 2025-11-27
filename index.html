@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0" />
+        <link
+            rel="stylesheet"
+            href="./style.css" />
+        <title>Daily Budget Calculator</title>
+    </head>
+    <body>
+        <div class="card">
+            <h2>Daily Budget Calculator</h2>
+            <div
+                class="today"
+                id="today"></div>
+
+            <label for="target">1. How much do you want to save?</label>
+            <input
+                name="target"
+                type="number"
+                id="target" />
+
+            <label for="current">2. How much do you have now?</label>
+            <input
+                name="current"
+                type="number"
+                id="current" />
+
+            <label for="deadline">3. Until what date?</label>
+            <input
+                name="deadline"
+                type="date"
+                id="deadline"
+                value="" />
+            <label>
+                <input
+                    type="checkbox"
+                    id="fromTomorrow" />
+                Start counting from tomorrow
+            </label>
+
+            <button onclick="calculate()">Calculate</button>
+
+            <div
+                class="result"
+                id="result"></div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
